@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Roshni Nasa Mukti Kendra</title>
+    <meta name="description" content="View photos of Roshni Nasa Mukti Kendra campus, patient rooms, dining hall, therapy areas, and daily yoga wellness activities.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.png" alt="Roshni Foundation Logo" class="logo-img">
+                <div class="logo-text">
+                    <span class="logo-title">Roshni Foundation</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="tel:07453822995" class="btn-emergency">
+                    <i class="fa-solid fa-phone-volume animate-pulse"></i>
+                    <span>Helpline: 07453822995</span>
+                </a>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main style="padding-top: 100px;">
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery-section scroll-reveal revealed">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">A Glimpse of Roshni</span>
+                    <h2 class="section-title">Our Facility & Activities</h2>
+                    <p class="section-desc">Take a look inside our peaceful, clean, and modern facility designed to provide maximum comfort during the recovery phase.</p>
+                </div>
+
+                <div class="gallery-grid" id="gallery-grid">
+
+                    <!-- Gallery Item 1 (roshni_foundation.jpg) -->
+                    <div class="gallery-item">
+                        <div class="gallery-img-container">
+                            <img src="assets/roshni_foundation.jpg" alt="Roshni Foundation Group Session" onerror="this.src='https://placehold.co/600x450/0f172a/ffffff?text=Group+Session'">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h4>Group Counseling Session</h4>
+                                    <p>Experienced advisors conducting interactive group rehabilitation classes.</p>
+                                    <button class="btn-zoom" onclick="zoomImage('assets/roshni_foundation.jpg', 'Group Counseling Session')"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 2 (gallery_new_1.jpg) -->
+                    <div class="gallery-item">
+                        <div class="gallery-img-container">
+                            <img src="assets/gallery_new_1.jpg" alt="Roshni Facility Campus" onerror="this.src='https://placehold.co/600x450/0f172a/ffffff?text=Campus'">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h4>Facility Interior View</h4>
+                                    <p>Spacious and hygienic indoor common spaces for residents.</p>
+                                    <button class="btn-zoom" onclick="zoomImage('assets/gallery_new_1.jpg', 'Facility Interior View')"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 3 (gallery_new_2.jpg) -->
+                    <div class="gallery-item">
+                        <div class="gallery-img-container">
+                            <img src="assets/gallery_new_2.jpg" alt="Counseling Session" onerror="this.src='https://placehold.co/600x450/0f172a/ffffff?text=Counseling'">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h4>Individual Consultation</h4>
+                                    <p>Advisors guiding patients through structured recovery pathways.</p>
+                                    <button class="btn-zoom" onclick="zoomImage('assets/gallery_new_2.jpg', 'Individual Consultation')"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 4 (gallery_new_3.jpg) -->
+                    <div class="gallery-item">
+                        <div class="gallery-img-container">
+                            <img src="assets/gallery_new_3.jpg" alt="Wellness Activity" onerror="this.src='https://placehold.co/600x450/0f172a/ffffff?text=Wellness'">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h4>Fitness & Exercise</h4>
+                                    <p>Residents engaging in physical wellness exercises and recreation.</p>
+                                    <button class="btn-zoom" onclick="zoomImage('assets/gallery_new_3.jpg', 'Fitness & Exercise')"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 5 (gallery_new_4.jpg) -->
+                    <div class="gallery-item">
+                        <div class="gallery-img-container">
+                            <img src="assets/gallery_new_4.jpg" alt="Living Quarters" onerror="this.src='https://placehold.co/600x450/0f172a/ffffff?text=Rooms'">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h4>Well-Maintained Rooms</h4>
+                                    <p>Clean and ventilated accommodations built for maximum comfort.</p>
+                                    <button class="btn-zoom" onclick="zoomImage('assets/gallery_new_4.jpg', 'Well-Maintained Rooms')"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 6 (gallery_new_5.jpg) -->
+                    <div class="gallery-item">
+                        <div class="gallery-img-container">
+                            <img src="assets/gallery_new_5.jpg" alt="Community Gathering" onerror="this.src='https://placehold.co/600x450/0f172a/ffffff?text=Community'">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h4>Interactive Seminars</h4>
+                                    <p>Educators and recovered speakers sharing positive life journeys.</p>
+                                    <button class="btn-zoom" onclick="zoomImage('assets/gallery_new_5.jpg', 'Interactive Seminars')"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 7 (gallery_new_6.jpg) -->
+                    <div class="gallery-item">
+                        <div class="gallery-img-container">
+                            <img src="assets/gallery_new_6.jpg" alt="Dining and Nutrition" onerror="this.src='https://placehold.co/600x450/0f172a/ffffff?text=Dining'">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h4>Hygienic Dining Setup</h4>
+                                    <p>Serving healthy, balanced vegetarian meals to support physical healing.</p>
+                                    <button class="btn-zoom" onclick="zoomImage('assets/gallery_new_6.jpg', 'Hygienic Dining Setup')"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 8 (gallery_new_7.jpg) -->
+                    <div class="gallery-item">
+                        <div class="gallery-img-container">
+                            <img src="assets/gallery_new_7.jpg" alt="Meditation & Yoga" onerror="this.src='https://placehold.co/600x450/0f172a/ffffff?text=Meditation'">
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h4>Guided Spiritual Session</h4>
+                                    <p>Structured meditation classes to help build inner focus and peace.</p>
+                                    <button class="btn-zoom" onclick="zoomImage('assets/gallery_new_7.jpg', 'Guided Spiritual Session')"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.png" alt="Roshni Foundation Logo" class="logo-img" style="height: 65px;">
+                </a>
+                <p class="footer-desc">Roshni Nasa Mukti Kendra is a state-licensed, medical-grade recovery and rehabilitation facility. We specialize in bringing individuals out of the grip of addiction through structured, holistic healing programmes.</p>
+
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Our Programs</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Treatment Programs</h3>
+                <ul>
+                    <li><a href="services.html">Clinical Detoxification</a></li>
+                    <li><a href="services.html">Rehabilitation Care</a></li>
+                    <li><a href="services.html">Dual Diagnosis therapy</a></li>
+                    <li><a href="services.html">Yoga and Mindfulness</a></li>
+                    <li><a href="services.html">Aftercare Program</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Emergency Contact</h3>
+                <p>If you or someone you care about needs urgent rehabilitation support, call our emergency hotline directly.</p>
+                <a href="tel:07453822995" class="footer-hotline">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <span>07453822995</span>
+                </a>
+                <span class="footer-availability">Available 24 hours / 7 days a week</span>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Roshni Nasa Mukti Kendra. All rights reserved.</p>
+                <div class="footer-meta-links">
+                    <a href="#">Privacy Policy</a>
+                    <span>|</span>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Image Zoom Modal -->
+    <div id="zoom-modal" class="modal">
+        <div class="modal-backdrop" onclick="closeZoomModal()"></div>
+        <div class="modal-content modal-content-zoom">
+            <button class="modal-close" onclick="closeZoomModal()"><i class="fa-solid fa-xmark"></i></button>
+            <div class="zoom-body">
+                <img id="zoomed-image" src="" alt="Zoomed view">
+                <h4 id="zoomed-title">Image Title</h4>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>

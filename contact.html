@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Roshni Nasha Mukti Kendra</title>
+    <meta name="description" content="Reach out to Roshni Nasha Mukti Kendra. Contact our 24/7 rehabilitation helpline or send us a confidential message for admissions and inquiries.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.png" alt="Roshni Foundation Logo" class="logo-img">
+                <div class="logo-text">
+                    <span class="logo-title">Roshni Foundation</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="tel:07453822995" class="btn-emergency">
+                    <i class="fa-solid fa-phone-volume animate-pulse"></i>
+                    <span>Helpline: 07453822995</span>
+                </a>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main style="padding-top: 100px;">
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal revealed">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">We Are Ready to Help You</h2>
+                    <p class="section-desc">Taking the first step is the hardest part. Contact our helpline 24/7 or send us a message, and our counselors will get in touch with you immediately. Confidentiality is guaranteed.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Information -->
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <p>Reach out to us through any of the following channels. We operate round the clock to ensure urgent help is always available.</p>
+                        
+                        <div class="info-details">
+                            <a href="tel:07453822995" class="info-item-link">
+                                <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="info-text">
+                                    <h4>Helpline (24/7)</h4>
+                                    <p>07453822995</p>
+                                    <span class="info-note">Call for emergency admission</span>
+                                </div>
+                            </a>
+
+                            <a href="mailto:roshninashamuktikendra@gmail.com" class="info-item-link">
+                                <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="info-text">
+                                    <h4>Email Address</h4>
+                                    <p>roshninashamuktikendra@gmail.com</p>
+                                    <span class="info-note">All emails are 100% confidential</span>
+                                </div>
+                            </a>
+
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="info-text">
+                                    <h4>Our Centre Address</h4>
+                                    <p>21, Bypass road, near Kanishk Hospital, Ashok Vihar, Ganesh Vihar, Ajabpur Kalan, Dehradun, Uttarakhand 248121</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Simulated Interactive Map -->
+                        <div class="map-container">
+                            <div class="map-placeholder">
+                                <i class="fa-solid fa-map-location-dot map-icon"></i>
+                                <span>Interactive Map Simulator</span>
+                                <p>21, Bypass road, near Kanishk Hospital, Ashok Vihar, Ganesh Vihar, Ajabpur Kalan, Dehradun, Uttarakhand 248121</p>
+                                <button class="btn btn-secondary btn-sm" onclick="showMapDirection()">Get Directions <i class="fa-solid fa-location-arrow"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container">
+                        <h3>Send a Confidential Query</h3>
+                        <form id="contact-form" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name / Guardian Name</label>
+                                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                                    <span class="error-msg">Please enter your name.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Contact Number</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="Enter 10-digit number" required>
+                                    <span class="error-msg">Please enter a valid 10-digit phone number.</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address (Optional)</label>
+                                <input type="email" id="email" name="email" placeholder="Enter email address">
+                                <span class="error-msg">Please enter a valid email address.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="concern">Primary Concern</label>
+                                <select id="concern" name="concern" required>
+                                    <option value="" disabled selected>Select concern category</option>
+                                    <option value="detox">Alcohol / Drug Detoxification</option>
+                                    <option value="therapy">Psychotherapy & Counseling</option>
+                                    <option value="alcohol">Alcohol Rehabilitation</option>
+                                    <option value="substance">Substance Abuse Care</option>
+                                    <option value="yoga">Yoga & Mindfulness</option>
+                                    <option value="relapse">Relapse Prevention</option>
+                                    <option value="other">Other Concerns / Inquiry</option>
+                                </select>
+                                <span class="error-msg">Please select a concern category.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Describe Your Concern (Confidential)</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Let us know how we can assist you. Your query will remain strictly private." required></textarea>
+                                <span class="error-msg">Please share details about your concern.</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                                <span>Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.png" alt="Roshni Foundation Logo" class="logo-img" style="height: 65px;">
+                </a>
+                <p class="footer-desc">Roshni Nasa Mukti Kendra is a state-licensed, medical-grade recovery and rehabilitation facility. We specialize in bringing individuals out of the grip of addiction through structured, holistic healing programmes.</p>
+
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Our Programs</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Treatment Programs</h3>
+                <ul>
+                    <li><a href="services.html">Clinical Detoxification</a></li>
+                    <li><a href="services.html">Rehabilitation Care</a></li>
+                    <li><a href="services.html">Dual Diagnosis therapy</a></li>
+                    <li><a href="services.html">Yoga and Mindfulness</a></li>
+                    <li><a href="services.html">Aftercare Program</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Emergency Contact</h3>
+                <p>If you or someone you care about needs urgent rehabilitation support, call our emergency hotline directly.</p>
+                <a href="tel:07453822995" class="footer-hotline">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <span>07453822995</span>
+                </a>
+                <span class="footer-availability">Available 24 hours / 7 days a week</span>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Roshni Nasa Mukti Kendra. All rights reserved.</p>
+                <div class="footer-meta-links">
+                    <a href="#">Privacy Policy</a>
+                    <span>|</span>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Contact Success Toast/Modal -->
+    <div id="toast" class="toast">
+        <div class="toast-content">
+            <i class="fa-solid fa-circle-check toast-icon"></i>
+            <div class="toast-message">
+                <h4>Message Sent Successfully!</h4>
+                <p>Our counselor will contact you confidentially within 2 hours.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Direction Map Popup Simulator -->
+    <div id="map-modal" class="modal">
+        <div class="modal-backdrop" onclick="closeMapModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeMapModal()"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body text-center">
+                <i class="fa-solid fa-location-dot" style="font-size: 3rem; color: var(--color-healing); margin-bottom: 1rem;"></i>
+                <h3>Directions to Roshni Kendra</h3>
+                <p>Simulating navigation route from your current location to:<br><strong>21, Bypass road, near Kanishk Hospital, Ashok Vihar, Ganesh Vihar, Ajabpur Kalan, Dehradun, Uttarakhand 248121</strong></p>
+                <div class="simulated-route">
+                    <div class="route-step"><i class="fa-solid fa-turn-up"></i> Head North on Main Rd (500m)</div>
+                    <div class="route-step"><i class="fa-solid fa-turn-right"></i> Turn right onto Eco Park Rd (1.2 km)</div>
+                    <div class="route-step"><i class="fa-solid fa-flag-checkered"></i> Arrive at Roshni Kendra on your left</div>
+                </div>
+                <button class="btn btn-primary" onclick="closeMapModal()">Close Simulator</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treatment Programs & Services | Roshni Nasa Mukti Kendra</title>
+    <meta name="description" content="Explore our specialized de-addiction and rehabilitation services, including medical detox, counseling, psychotherapy, alcohol rehab, yoga, and relapse prevention.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.png" alt="Roshni Foundation Logo" class="logo-img">
+                <div class="logo-text">
+                    <span class="logo-title">Roshni Foundation</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="tel:07453822995" class="btn-emergency">
+                    <i class="fa-solid fa-phone-volume animate-pulse"></i>
+                    <span>Helpline: 07453822995</span>
+                </a>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main style="padding-top: 100px;">
+
+        <!-- Services Section -->
+        <section id="services" class="services-section scroll-reveal revealed">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Our Expertise</span>
+                    <h2 class="section-title">Specialized Treatment Programs</h2>
+                    <p class="section-desc">We offer personalized rehabilitation pathways tailored to the specific needs of each individual, facilitating safe and lasting recovery.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-briefcase-medical"></i></div>
+                        <h3>Supervised Detox</h3>
+                        <p>Medically managed withdrawal programs supervised by experienced doctors to safely clean the body of harmful substances while managing withdrawal symptoms.</p>
+                        <div class="service-link" onclick="openServiceDetails('detox')">Read More <i class="fa-solid fa-chevron-right"></i></div>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-comments"></i></div>
+                        <h3>Psychotherapy & CBT</h3>
+                        <p>Individual and group counseling sessions utilizing Cognitive Behavioral Therapy to address the psychological triggers and underlying causes of addiction.</p>
+                        <div class="service-link" onclick="openServiceDetails('therapy')">Read More <i class="fa-solid fa-chevron-right"></i></div>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-seedling"></i></div>
+                        <h3>Alcohol Rehabilitation</h3>
+                        <p>A comprehensive program structured to help individuals break free from alcohol dependence, restore physical health, and re-establish life goals.</p>
+                        <div class="service-link" onclick="openServiceDetails('alcohol')">Read More <i class="fa-solid fa-chevron-right"></i></div>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-pills"></i></div>
+                        <h3>Substance Abuse Care</h3>
+                        <p>Specialized clinical care for substance, narcotic, and prescription drug dependence, using modern psychotherapeutic recovery frameworks.</p>
+                        <div class="service-link" onclick="openServiceDetails('substance')">Read More <i class="fa-solid fa-chevron-right"></i></div>
+                    </div>
+
+                    <!-- Service 5 -->
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-spa"></i></div>
+                        <h3>Yoga & Meditation</h3>
+                        <p>Daily guided sessions designed to restore mental clarity, decrease anxiety, control cravings, and improve physical flexibility and strength.</p>
+                        <div class="service-link" onclick="openServiceDetails('yoga')">Read More <i class="fa-solid fa-chevron-right"></i></div>
+                    </div>
+
+                    <!-- Service 6 -->
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-shield-heart"></i></div>
+                        <h3>Relapse Prevention</h3>
+                        <p>Equipping individuals with essential coping strategies, trigger identification, and ongoing mentorship to build confidence for long-term sobriety.</p>
+                        <div class="service-link" onclick="openServiceDetails('relapse')">Read More <i class="fa-solid fa-chevron-right"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.png" alt="Roshni Foundation Logo" class="logo-img" style="height: 65px;">
+                </a>
+                <p class="footer-desc">Roshni Nasa Mukti Kendra is a state-licensed, medical-grade recovery and rehabilitation facility. We specialize in bringing individuals out of the grip of addiction through structured, holistic healing programmes.</p>
+
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Our Programs</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Treatment Programs</h3>
+                <ul>
+                    <li><a href="services.html">Clinical Detoxification</a></li>
+                    <li><a href="services.html">Rehabilitation Care</a></li>
+                    <li><a href="services.html">Dual Diagnosis therapy</a></li>
+                    <li><a href="services.html">Yoga and Mindfulness</a></li>
+                    <li><a href="services.html">Aftercare Program</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Emergency Contact</h3>
+                <p>If you or someone you care about needs urgent rehabilitation support, call our emergency hotline directly.</p>
+                <a href="tel:07453822995" class="footer-hotline">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <span>07453822995</span>
+                </a>
+                <span class="footer-availability">Available 24 hours / 7 days a week</span>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Roshni Nasa Mukti Kendra. All rights reserved.</p>
+                <div class="footer-meta-links">
+                    <a href="#">Privacy Policy</a>
+                    <span>|</span>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Service Detail Modal -->
+    <div id="service-modal" class="modal">
+        <div class="modal-backdrop" onclick="closeServiceModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeServiceModal()"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body" id="modal-service-body">
+                <!-- Content will be injected dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
