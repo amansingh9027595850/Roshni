@@ -1289,6 +1289,8 @@ button, input, select, textarea {
     color: var(--color-primary);
     font-weight: 700;
     font-size: 1.15rem;
+    word-break: break-word;
+    overflow-wrap: break-word;
 }
 
 .info-note {
@@ -1951,6 +1953,18 @@ button, input, select, textarea {
     .gallery-grid-3x3 {
         grid-template-columns: 1fr;
     }
+    
+    .info-item-link, .info-item {
+        padding: 15px;
+        gap: 12px;
+    }
+    
+    .info-icon {
+        width: 44px;
+        height: 44px;
+        border-radius: 10px;
+        font-size: 1.15rem;
+    }
 }
 
 /* ==========================================
@@ -2022,6 +2036,15 @@ button, input, select, textarea {
 @media (max-width: 768px) {
     html {
         font-size: 15px;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .modal-content {
+        width: 92%;
+        padding: 30px 20px;
     }
     
     .navbar-container {
@@ -2125,5 +2148,18 @@ button, input, select, textarea {
         flex-direction: column;
         gap: 16px;
         text-align: center;
+    }
+}
+
+/* Extra Small Mobile Layout (480px) */
+@media (max-width: 480px) {
+    .logo-img {
+        height: 42px;
+    }
+    .logo-title {
+        font-size: 1.2rem;
+    }
+    .logo {
+        gap: 8px;
     }
 }
